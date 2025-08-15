@@ -1,0 +1,10 @@
+opencv-python
+tensorflow
+numpy
+pandas
+face-recognition
+dlib-binary
+Pillow
+matplotlib
+seaborn
+openpyxl

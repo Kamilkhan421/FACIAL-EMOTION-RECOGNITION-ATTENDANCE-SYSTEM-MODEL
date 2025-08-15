@@ -1,0 +1,12 @@
+opencv-python
+torch
+torchvision
+numpy
+pandas
+face-recognition
+dlib-binary
+Pillow
+matplotlib
+seaborn
+openpyxl
+scikit-learn
